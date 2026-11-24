@@ -8,6 +8,10 @@ project pays for it.
 - **`master` is trunk and is the only thing deployed.** Work goes on
   short-lived branches and merges back. There is no develop branch and there
   are no release branches.
+- **Branch in a worktree, never by switching the main checkout**, where
+  other sessions commit: `git worktree add -b <branch>
+  .claude/worktrees/<branch> master`, then `ts worktree-setup` in it
+  (`LANDING.md` § *Worktrees*).
 - **The verbs are not synonyms.** *Land* merges a branch onto `master`, pushes
   `master`, and cleans up the branch and its worktree. It puts the change in
   nobody's hands. *Deploy* puts it in everybody's hands. A project that ships
